@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="498" viewBox="0 0 960 498">
+<rect width="100%" height="100%" fill="#06121f"/>
+<text x="48" y="56" font-family="sans-serif" font-size="28" font-weight="bold" fill="#e6f2ff">Presença com propósito — nota 95/100</text>
+<text x="48" y="88" font-family="sans-serif" font-size="15" fill="#8fb6d9">12 posts · 2.4 por semana · maior pausa de 5 dias</text>
+<circle cx="170" cy="205" r="70" fill="none" stroke="#12314d" stroke-width="16"/>
+<circle cx="170" cy="205" r="70" fill="none" stroke="#38bdf8" stroke-width="16" stroke-linecap="round" stroke-dasharray="440 440" transform="rotate(-90 170 205)"/>
+<text x="170" y="218" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="bold" fill="#e6f2ff">100%</text>
+<text x="170" y="308" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#8fb6d9">consistência</text>
+<circle cx="470" cy="205" r="70" fill="none" stroke="#12314d" stroke-width="16"/>
+<circle cx="470" cy="205" r="70" fill="none" stroke="#818cf8" stroke-width="16" stroke-linecap="round" stroke-dasharray="440 440" transform="rotate(-90 470 205)"/>
+<text x="470" y="218" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="bold" fill="#e6f2ff">100%</text>
+<text x="470" y="308" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#8fb6d9">alinhamento</text>
+<circle cx="770" cy="205" r="70" fill="none" stroke="#12314d" stroke-width="16"/>
+<circle cx="770" cy="205" r="70" fill="none" stroke="#2dd4bf" stroke-width="16" stroke-linecap="round" stroke-dasharray="369 440" transform="rotate(-90 770 205)"/>
+<text x="770" y="218" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="bold" fill="#e6f2ff">84%</text>
+<text x="770" y="308" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#8fb6d9">equilíbrio</text>
+<text x="48" y="362" font-family="sans-serif" font-size="17" fill="#e6f2ff">ensino</text>
+<rect x="240" y="348" width="560" height="18" rx="9" fill="#12314d"/>
+<rect x="240" y="348" width="560" height="18" rx="9" fill="#38bdf8"/>
+<text x="820" y="362" font-family="sans-serif" font-size="16" fill="#8fb6d9">5 posts</text>
+<text x="48" y="418" font-family="sans-serif" font-size="17" fill="#e6f2ff">bastidores</text>
+<rect x="240" y="404" width="560" height="18" rx="9" fill="#12314d"/>
+<rect x="240" y="404" width="448" height="18" rx="9" fill="#38bdf8"/>
+<text x="820" y="418" font-family="sans-serif" font-size="16" fill="#8fb6d9">4 posts</text>
+<text x="48" y="474" font-family="sans-serif" font-size="17" fill="#e6f2ff">peças</text>
+<rect x="240" y="460" width="560" height="18" rx="9" fill="#12314d"/>
+<rect x="240" y="460" width="336" height="18" rx="9" fill="#38bdf8"/>
+<text x="820" y="474" font-family="sans-serif" font-size="16" fill="#8fb6d9">3 posts</text>
+</svg>
